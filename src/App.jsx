@@ -424,7 +424,7 @@ export default function App() {
               <label className="mb-1 block text-sm text-gray-700">Zalijepi JSON (mogu i objekti odvojeni zarezima bez uglastih zagrada)</label>
               <textarea
                 className="h-44 w-full resize-vertical rounded-2xl border p-3 text-sm"
-                placeholder="{\"germanWord\": \"...\", ...}, { ... }"
+                placeholder='{"germanWord": "...", ...}, { ... }'
                 value={jsonText}
                 onChange={(e) => setJsonText(e.target.value)}
               />
